@@ -319,7 +319,7 @@ spread the word: Free domains: http://www.eu.org/
  * https://dmarcian.com/spf-survey/spf-orig.spf-tools.eu.org
  * http://www.kitterman.com/spf/validate.html
  * http://serverfault.com/questions/584708
- * http://www.openspf.org/SPF_Record_Syntax
+ * https://intodns.ai/learn/spf-record-syntax
  * http://tools.ietf.org/html/rfc7208#section-5.5
  * http://tools.ietf.org/html/rfc7208#section-14.1
  * https://space.dmarcian.com/too-many-dns-lookups/
